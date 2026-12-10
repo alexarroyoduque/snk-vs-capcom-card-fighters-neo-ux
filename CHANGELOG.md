@@ -1,20 +1,9 @@
 # Changelog
 
-### 0.0.5 (24, november 2026)
-- Postion marks
-- Color marks
-
-### 0.0.4 (23, november 2026)
-- shop navigation
-- hand navigation up/down
-- hand black flickering fixed
-
-## 0.0.3 (21 november, 2026)
-- Shop badge: yellow NEW on red for cards not yet collected; hidden in the Album.
-- Reward badge: NEW for first-time card rewards, tracking collection status before acquisition.
-
-## 0.0.2 (17 november, 2026)
-- Album badges: A = Album, D = Deck
-
-## 0.0.1 (17 november, 2026)
-- Card hand interface with all data
+### 1.0.0 (11, December 2026)
+- Navigation through hand card details
+- Hand card details with *back-up* markers
+- “NEW” badge after winning a battle and in the shop
+- Navigation through shop item details
+- Shop: *back-up* markers
+- Album: *back-up* markers

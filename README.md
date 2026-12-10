@@ -9,7 +9,7 @@ Improved user experience for the Capcom version of SNK vs. Capcom - Card Fighter
 
 You need a ROM of **SNK vs. Capcom - Card Fighters' Clash - Capcom Version (USA, Europe)**.
 
-Then apply the [neo-interface.ips](./neo-interface.ips) patch using a tool such as [RomPatcherJS](https://www.marcrobledo.com/RomPatcher.js).
+Then apply the [neo-ux.ips](./neo-ux.ips) patch using a tool such as [RomPatcherJS](https://www.marcrobledo.com/RomPatcher.js).
 
 ```
 Database match: SNK vs. Capcom - Card Fighters' Clash - Capcom Version (USA, Europe)
@@ -28,28 +28,27 @@ File/ROM CRC32: 80CE137B
 
 ## What does the patch change in the card hand screen?
 
-- Available SP remains visible.
 - You can browse through cards and view all their information on the same screen.
 - Use **Up/Down** to browse the cards in your hand.
-- Browsing refreshes the existing detail without the black close/reopen flash.
-- Navigation arrows keep their colors throughout each card change.
-- Back-up indicators:
-  - **Green R:** The card it can combine with is already in your ring.
-  - **Blue dot:** The card it can combine with is in your hand but has not yet been played onto the board.
+- Browsing refreshes the existing detail without the black close/reopen.
+- *Back-up* indicators:
+  - **Green R:** The card it can *back-up* with is already in your ring.
+  - **Blue dot:** The card it can *back-up* with is in your hand but has not yet been played onto the Ring.
   - These indicators eliminate the need to mentally keep track of possible combinations.
+- Available SP remains visible.
 
 ## What changes in the shop?
 
 - Use **Up/Down** inside a card's detail to browse the available shop offers. Empty offers are skipped.
 - **A/B** return to the native TRADE menu with the current offer selected.
 - White arrows matching the Album indicate available offers above and below. An arrow is hidden when no offer remains in that direction.
-- Cards not yet collected show a yellow **NEW** badge on red below their ID panel.
-- Collected cards do not show the badge. It never appears in the Album.
+- Cards not yet collected show a **NEW** badge on red below their ID panel.
+- *Back-up* markers: If you have a card you can use to *back-up* another card, it will be shown in the card details, both in the album and in the deck.
 
 ## What changes after winning a card?
 
 - First-time card rewards show the same **NEW** badge beside the awarded card.
-- Duplicate rewards do not show the badge. Older save states use the first-copy count as a compatibility fallback.
+- Duplicate rewards do not show the badge.
 
 ## Development documentation (spanish)
 
