@@ -24,7 +24,7 @@ def read_version():
 def build_rom(source, output_dir=DEFAULT_OUTPUT_DIR, force=False):
     source = Path(source).resolve()
     version = read_version()
-    destination = Path(output_dir) / f"{source.stem} -{version}{source.suffix}"
+    destination = Path(output_dir) / f"{source.stem}-neo-ux-{version}{source.suffix}"
     if destination.is_symlink():
         raise ValueError("The output cannot be a symbolic link")
     destination = destination.resolve()
