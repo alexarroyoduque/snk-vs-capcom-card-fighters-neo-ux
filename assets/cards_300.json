@@ -1,0 +1,2402 @@
+[
+  {
+    "id": "S001",
+    "name": "Terry",
+    "type": "character",
+    "company": "snk",
+    "skill": "Terry Rush: Keeps character out of Freeze Phase after he attacks.",
+    "skill_spanish": "Evita que el personaje entre en Freeze Phase, aun si ataca."
+  },
+  {
+    "id": "S002",
+    "name": "Andy",
+    "type": "character",
+    "company": "snk",
+    "skill": "Shadow Slicer: Randomly selects one enemy card from their hand and discards it.",
+    "skill_spanish": "Se elige una 1 carta enemiga al azar y se la descarta."
+  },
+  {
+    "id": "S003",
+    "name": "Joe",
+    "type": "character",
+    "company": "snk",
+    "skill": "S-Upper: Draw 2 cards from enemy's deck and discard them.",
+    "skill_spanish": "Se toman hasta 2 cartas del mazo del rival y se las pone en su pila de descarte."
+  },
+  {
+    "id": "S004",
+    "name": "Mai",
+    "type": "character",
+    "company": "snk",
+    "skill": "Morph: Discard your hand and draw the same number of cards you discarded plus 1.",
+    "skill_spanish": "Descarta tu mano y te deja tomar el mismo numero de cartas + 1 extra."
+  },
+  {
+    "id": "S005",
+    "name": "Billy",
+    "type": "character",
+    "company": "snk",
+    "skill": "Shrike Drop: See enemy's cards. If he/she has any AC cards, you may discard 1.",
+    "skill_spanish": "Mira las cartas del rival. Si tiene cartas AC, podes poner una en su pila de descarte."
+  },
+  {
+    "id": "S006",
+    "name": "Kim",
+    "type": "character",
+    "company": "snk",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "S007",
+    "name": "Duck King",
+    "type": "character",
+    "company": "snk",
+    "skill": "Duck Dance: Raise 1 team-mate's BP 300 points.",
+    "skill_spanish": "Aumenta el BP de un personaje en 300 puntos."
+  },
+  {
+    "id": "S008",
+    "name": "Blue Mary",
+    "type": "character",
+    "company": "snk",
+    "skill": "M. Arachnid: Keeps one Frozen character Frozen for another turn.",
+    "skill_spanish": "Mantiene a un personaje enemigo (que este en Freeze Phase) congelado en la proxima Action Phase."
+  },
+  {
+    "id": "S009",
+    "name": "Hon Fu",
+    "type": "character",
+    "company": "snk",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "S010",
+    "name": "Bob",
+    "type": "character",
+    "company": "snk",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "S011",
+    "name": "Yamazaki",
+    "type": "character",
+    "company": "snk",
+    "skill": "Face Off: Freeze any other character than this one.",
+    "skill_spanish": "Congela a cualquier otro personaje que no sea este."
+  },
+  {
+    "id": "S012",
+    "name": "Chong Shu",
+    "type": "character",
+    "company": "snk",
+    "skill": "Fogey Fists: KO's one other character in your ring. Add their BP to Chong Shu.",
+    "skill_spanish": "Noquea (KO) un personaje en tu ring. Los BP de este aumentan de acuerdo al BP del personaje noqueado."
+  },
+  {
+    "id": "S013",
+    "name": "Chong Lei",
+    "type": "character",
+    "company": "snk",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "S014",
+    "name": "Rick",
+    "type": "character",
+    "company": "snk",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "S015",
+    "name": "Xiang Fei",
+    "type": "character",
+    "company": "snk",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "S016",
+    "name": "Alfred",
+    "type": "character",
+    "company": "snk",
+    "skill": "W-Rider: Allow this character to attack on the turn that he was played.",
+    "skill_spanish": "Deja al personaje atacar en el turno en que es jugado."
+  },
+  {
+    "id": "S017",
+    "name": "Tsugumi",
+    "type": "character",
+    "company": "snk",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "S018",
+    "name": "Krauser",
+    "type": "character",
+    "company": "snk",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "S019",
+    "name": "Geese",
+    "type": "character",
+    "company": "snk",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "S020",
+    "name": "Ryo",
+    "type": "character",
+    "company": "snk",
+    "skill": "Spirit Surge: Discard 1 AC card from hand to gain 1 SP for each card remaining in your hand.",
+    "skill_spanish": "Elegi una carta AC de tu mano y descartala. Obtenes 1 SP por cada carta en tu mano."
+  },
+  {
+    "id": "S021",
+    "name": "Robert",
+    "type": "character",
+    "company": "snk",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "S022",
+    "name": "Yuri",
+    "type": "character",
+    "company": "snk",
+    "skill": "Bring it on!: Lower enemy's total SP by 3.",
+    "skill_spanish": "Baja el SP del enemigo 3 puntos."
+  },
+  {
+    "id": "S023",
+    "name": "Takuma",
+    "type": "character",
+    "company": "snk",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "S024",
+    "name": "Mr. Karate",
+    "type": "character",
+    "company": "snk",
+    "skill": "M.I.A.: Shuffles deck after this card is returned to deck.",
+    "skill_spanish": "El personaje vuelve al mazo y se mezcla despues de eso."
+  },
+  {
+    "id": "S025",
+    "name": "King",
+    "type": "character",
+    "company": "snk",
+    "skill": "Dealer: Discard your entire hand, and pick any 1 card from your deck. Then shuffle deck.",
+    "skill_spanish": "Descarga la mano entera. Mezcla el mazo despues de elegir una carta y ponerla en la mano."
+  },
+  {
+    "id": "S026",
+    "name": "John",
+    "type": "character",
+    "company": "snk",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "S027",
+    "name": "Lee Pylon",
+    "type": "character",
+    "company": "snk",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "S028",
+    "name": "Mr.Big",
+    "type": "character",
+    "company": "snk",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "S029",
+    "name": "Eiji",
+    "type": "character",
+    "company": "snk",
+    "skill": "Prophecy: After seeing your deck's top 3 cards, rearrange them in any order.",
+    "skill_spanish": "Despues de ver las 3 cartas de arriba del mazo, reordenalas en cualquier orden."
+  },
+  {
+    "id": "S030",
+    "name": "Kasumi",
+    "type": "character",
+    "company": "snk",
+    "skill": "Overlap Crunch: Discard 1 AC from your hand to damage your enemy for 300 HP.",
+    "skill_spanish": "Toma una carta AC de la mano y descartala. Se le hacen 300 puntos de daño al enemigo."
+  },
+  {
+    "id": "S031",
+    "name": "Haohmaru",
+    "type": "character",
+    "company": "snk",
+    "skill": "Iron Slice: Attack cuts through opponent, damaging your enemy's HP.",
+    "skill_spanish": "Hace daño al enemigo cuando este personaje es contraatacado."
+  },
+  {
+    "id": "S032",
+    "name": "Ukyo",
+    "type": "character",
+    "company": "snk",
+    "skill": "Dwindling Life: KO this character at the end of a turn whenever he attacks or counters.",
+    "skill_spanish": "Noquea este personaje despues del turno si ataca o contraataca."
+  },
+  {
+    "id": "S033",
+    "name": "Hanzo",
+    "type": "character",
+    "company": "snk",
+    "skill": "Dust Cloud: Return this character card to your hand.",
+    "skill_spanish": "Regresa este personaje a tu mano."
+  },
+  {
+    "id": "S034",
+    "name": "Galford",
+    "type": "character",
+    "company": "snk",
+    "skill": "Hey Poppy!: Draw one card.",
+    "skill_spanish": "Toma una carta."
+  },
+  {
+    "id": "S035",
+    "name": "Nakoruru (C) (Chivalry)",
+    "type": "character",
+    "company": "snk",
+    "skill": "Balm of Nature: Recover 500 HP.",
+    "skill_spanish": "Te da 500 HPs."
+  },
+  {
+    "id": "S036",
+    "name": "Nakoruru (T) (Treachary)",
+    "type": "character",
+    "company": "snk",
+    "skill": "Shikuroo's Fang: At the end of your turn, all frozen enemy characters take 200 damage.",
+    "skill_spanish": "Despues de terminar tu turno, le hace a todos los personajes \"congelados\" del rival 200 puntos de daño."
+  },
+  {
+    "id": "S037",
+    "name": "Nakoruru",
+    "type": "character",
+    "company": "snk",
+    "skill": "Mamahaha Call: Draw one card.",
+    "skill_spanish": "Toma una carta."
+  },
+  {
+    "id": "S038",
+    "name": "Rimururu (C) (Chivalry)",
+    "type": "character",
+    "company": "snk",
+    "skill": "Wind Whisper: Gain 100 HP.",
+    "skill_spanish": "Te da 100 HPs."
+  },
+  {
+    "id": "S039",
+    "name": "Rimururu (T) (Treachary)",
+    "type": "character",
+    "company": "snk",
+    "skill": "Konril: Freeze 1 enemy character.",
+    "skill_spanish": "Congela un personaje enemigo."
+  },
+  {
+    "id": "S040",
+    "name": "Jubei",
+    "type": "character",
+    "company": "snk",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "S041",
+    "name": "Charlotte",
+    "type": "character",
+    "company": "snk",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "S042",
+    "name": "Kyoshiro",
+    "type": "character",
+    "company": "snk",
+    "skill": "Warrior Dance: Raises BP of all your ring characters (including himself) by 100.",
+    "skill_spanish": "Aumenta 100 pts el BP de todos los personajes en tu ring, incluyendo a este."
+  },
+  {
+    "id": "S043",
+    "name": "Genan",
+    "type": "character",
+    "company": "snk",
+    "skill": "Peeping Kay!: See the enemy's hand.",
+    "skill_spanish": "Ves la mano del enemigo."
+  },
+  {
+    "id": "S044",
+    "name": "Tam Tam",
+    "type": "character",
+    "company": "snk",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "S045",
+    "name": "Cham Cham",
+    "type": "character",
+    "company": "snk",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "S046",
+    "name": "Genjuro",
+    "type": "character",
+    "company": "snk",
+    "skill": "I knew it!!!: Character cannot perform counter-attacks.",
+    "skill_spanish": "Desactiva el contraataque de este personaje."
+  },
+  {
+    "id": "S047",
+    "name": "Nicotine",
+    "type": "character",
+    "company": "snk",
+    "skill": "Exorcism Card: Disable all characters'  abilities.",
+    "skill_spanish": "Desactiva las habilidades [] (cuadrado) de todos los personajes."
+  },
+  {
+    "id": "S048",
+    "name": "Shizumaru",
+    "type": "character",
+    "company": "snk",
+    "skill": "Midsummer Rain: KO this character. Both players discard their hands.",
+    "skill_spanish": "Noquea a este personaje. Descarta las manos de ambos jugadores."
+  },
+  {
+    "id": "S049",
+    "name": "Gaira",
+    "type": "character",
+    "company": "snk",
+    "skill": "Shout!: Ends all characters' Freeze Phase.",
+    "skill_spanish": "Termina la Freeze Phase de todos los personajes."
+  },
+  {
+    "id": "S050",
+    "name": "Basara",
+    "type": "character",
+    "company": "snk",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "S051",
+    "name": "Kazuki",
+    "type": "character",
+    "company": "snk",
+    "skill": "Imbroglio: KO this character. Decrease a random ring character's life by 500.",
+    "skill_spanish": "Noquea este personaje. La vida de un personaje (al azar) disminuye en 500 puntos."
+  },
+  {
+    "id": "S052",
+    "name": "Sougetsu",
+    "type": "character",
+    "company": "snk",
+    "skill": "Frigid Smirk: Skip the enemy's next draw phase.",
+    "skill_spanish": "Evita que el rival tome una carta de su mazo en el siguiente turno."
+  },
+  {
+    "id": "S053",
+    "name": "Shiki (C) (Chivalry)",
+    "type": "character",
+    "company": "snk",
+    "skill": "NRG Syphoon: KO one of your characters to gain 200 HP.",
+    "skill_spanish": "Noquea a un personaje tuyo. Te da 200 HP."
+  },
+  {
+    "id": "S054",
+    "name": "Shiki (T) (Treachary)",
+    "type": "character",
+    "company": "snk",
+    "skill": "Yuga's Spell: Raises cost for ACs by 3 SP for both players.",
+    "skill_spanish": "Aumenta el costo de las cartas AC de ambos jugadores en 3 puntos."
+  },
+  {
+    "id": "S055",
+    "name": "Asra",
+    "type": "character",
+    "company": "snk",
+    "skill": "Rising Evil: Draw one discarded card, return it to deck, and shuffle deck.",
+    "skill_spanish": "Toma una carta de la pila de descarte, se la devuelve al mazo y se lo mezcla."
+  },
+  {
+    "id": "S056",
+    "name": "Taizan",
+    "type": "character",
+    "company": "snk",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "S057",
+    "name": "Amakusa",
+    "type": "character",
+    "company": "snk",
+    "skill": "Give Yourself: KO all other characters in your Ring and earn +3 SP for each KO'd character.",
+    "skill_spanish": "Noquea a todos los personajes en tu ring. Te da 3 SP por cada personaje noqueado."
+  },
+  {
+    "id": "S058",
+    "name": "Zankuro",
+    "type": "character",
+    "company": "snk",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "S059",
+    "name": "The Ump",
+    "type": "character",
+    "company": "snk",
+    "skill": "Mystic: Disable this character's attacks & counter-attacks.",
+    "skill_spanish": "Desactiva el ataque y contraataque de este personaje."
+  },
+  {
+    "id": "S060",
+    "name": "Kyo",
+    "type": "character",
+    "company": "snk",
+    "skill": "Orochi Wave: Decreases enemy's life by 500 HP.",
+    "skill_spanish": "Baja la vida del rival en 500 puntos."
+  },
+  {
+    "id": "S061",
+    "name": "Kyo (P)",
+    "type": "character",
+    "company": "snk",
+    "skill": "182 Ways: Lowers enemy's or an enemy character's HP/BP by 300.",
+    "skill_spanish": "Baja 300 HP a un personaje rival o al rival."
+  },
+  {
+    "id": "S062",
+    "name": "Benimaru",
+    "type": "character",
+    "company": "snk",
+    "skill": "Thundergod Fist: Lowers both his and one selected enemy character's BP by 500.",
+    "skill_spanish": "Baja 500 HPs a este personaje y a un personaje rival."
+  },
+  {
+    "id": "S063",
+    "name": "Daimon",
+    "type": "character",
+    "company": "snk",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "S064",
+    "name": "Heidern",
+    "type": "character",
+    "company": "snk",
+    "skill": "S-Bringer: Steal up to 3 SP if this character directly damages the opponent.",
+    "skill_spanish": "Roba hasta 3 SPs del enemigo cuando este personaje le hace daño."
+  },
+  {
+    "id": "S065",
+    "name": "Leona",
+    "type": "character",
+    "company": "snk",
+    "skill": "X-Calibre: Decrease 1 other character's life by 200.",
+    "skill_spanish": "Baja 200 puntos a otro personaje."
+  },
+  {
+    "id": "S066",
+    "name": "Ralf",
+    "type": "character",
+    "company": "snk",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "S067",
+    "name": "Clark",
+    "type": "character",
+    "company": "snk",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "S068",
+    "name": "A. Asamiya",
+    "type": "character",
+    "company": "snk",
+    "skill": "Psycho Charge: Raise SP by 3 point.",
+    "skill_spanish": "Aumenta 3 SPs."
+  },
+  {
+    "id": "S069",
+    "name": "Kensu",
+    "type": "character",
+    "company": "snk",
+    "skill": "Meat Muffin!: HP increases by 200",
+    "skill_spanish": "Te da 200 HPs."
+  },
+  {
+    "id": "S070",
+    "name": "Chin Gensai",
+    "type": "character",
+    "company": "snk",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "S071",
+    "name": "Chan",
+    "type": "character",
+    "company": "snk",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "S072",
+    "name": "Choi",
+    "type": "character",
+    "company": "snk",
+    "skill": "Enabler",
+    "skill_spanish": "Mezcla tu mazo o el del rival."
+  },
+  {
+    "id": "S073",
+    "name": "Saishu",
+    "type": "character",
+    "company": "snk",
+    "skill": "Exorcism: Decrease enemy's HP by 200.",
+    "skill_spanish": "Baja la vida del rival 200 puntos."
+  },
+  {
+    "id": "S074",
+    "name": "Shingo",
+    "type": "character",
+    "company": "snk",
+    "skill": "Burning Shingo: Decrease his and one other character's BP by 300.",
+    "skill_spanish": "Baja la vida de este personaje y de un personaje rival 300 puntos."
+  },
+  {
+    "id": "S075",
+    "name": "Chizuru",
+    "type": "character",
+    "company": "snk",
+    "skill": "Contain!: Discard 1 AC from hand to remove 1 character's ability AND reduce their BP to 100.",
+    "skill_spanish": "Elegi una carta AC de tu mano y descartala. Un personaje pierde sus habilidades y su BP se vuelve 100."
+  },
+  {
+    "id": "S076",
+    "name": "Iori",
+    "type": "character",
+    "company": "snk",
+    "skill": "Blood Contract: Disables this character's counter-attack.",
+    "skill_spanish": "Desactiva el contraataque de este personaje."
+  },
+  {
+    "id": "S077",
+    "name": "Yashiro",
+    "type": "character",
+    "company": "snk",
+    "skill": "Counterblow: Returns one other character to its original owner's hand.",
+    "skill_spanish": "Devuelve a otro personaje a su dueño original."
+  },
+  {
+    "id": "S078",
+    "name": "Shermie",
+    "type": "character",
+    "company": "snk",
+    "skill": "Be Gentle to Me: Disables enemy character's attack in next enemy turn.",
+    "skill_spanish": "Desactiva el ataque de un personaje rival en su proximo turno."
+  },
+  {
+    "id": "S079",
+    "name": "Chris",
+    "type": "character",
+    "company": "snk",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "S080",
+    "name": "Goenitz",
+    "type": "character",
+    "company": "snk",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "S081",
+    "name": "Orochi",
+    "type": "character",
+    "company": "snk",
+    "skill": "Sanity: Reduce both player's SP to 0.",
+    "skill_spanish": "Baja el SP de cada jugador a 0."
+  },
+  {
+    "id": "S082",
+    "name": "Mature",
+    "type": "character",
+    "company": "snk",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "S083",
+    "name": "Vice",
+    "type": "character",
+    "company": "snk",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "S084",
+    "name": "Wild Iori",
+    "type": "character",
+    "company": "snk",
+    "skill": "Kurf: Must KO one character with 800 or more BP or Wild Iori is discarded.",
+    "skill_spanish": "Noquea un personaje cuyo BP sea de 800 o mas (o a este personaje si no hay otro)."
+  },
+  {
+    "id": "S085",
+    "name": "Wild Leona",
+    "type": "character",
+    "company": "snk",
+    "skill": "Awakening: Must damage any 1 character 400 point.",
+    "skill_spanish": "Hace 400 puntos de daño a un personaje (o a este si no hay otro)."
+  },
+  {
+    "id": "S086",
+    "name": "K'",
+    "type": "character",
+    "company": "snk",
+    "skill": "Unstoppable: Decreases all other characters' life by 300 BP.",
+    "skill_spanish": "Baja el BP de todos los otros personajes en el ring 300 puntos."
+  },
+  {
+    "id": "S087",
+    "name": "Maxima",
+    "type": "character",
+    "company": "snk",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "S088",
+    "name": "kaede",
+    "type": "character",
+    "company": "snk",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "S089",
+    "name": "KAEDE",
+    "type": "character",
+    "company": "snk",
+    "skill": "Power Match: Spend 2 SP at the beginning of your turn, every turn.",
+    "skill_spanish": "Usa hasta 2 SPs al comienzo de tu turno."
+  },
+  {
+    "id": "S090",
+    "name": "Moriya",
+    "type": "character",
+    "company": "snk",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "S091",
+    "name": "Akari (P) (Power)",
+    "type": "character",
+    "company": "snk",
+    "skill": "100 Demon Night: KO every characters in the ring, including this one.",
+    "skill_spanish": "Noquea a todos los personajes, incluso este."
+  },
+  {
+    "id": "S092",
+    "name": "Akari (S) (Speed)",
+    "type": "character",
+    "company": "snk",
+    "skill": "One-Way Morph: Discard 1 character from hand with a  ability and activate it.",
+    "skill_spanish": "Toma una carta de personaje con una habilidad (Triangulo) y descartala. Imita el efecto de la carta que acabas de tomar."
+  },
+  {
+    "id": "S093",
+    "name": "Juzo",
+    "type": "character",
+    "company": "snk",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "S094",
+    "name": "Washizuka",
+    "type": "character",
+    "company": "snk",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "S095",
+    "name": "Kojiro",
+    "type": "character",
+    "company": "snk",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "S096",
+    "name": "Amano",
+    "type": "character",
+    "company": "snk",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "S097",
+    "name": "Mukuro",
+    "type": "character",
+    "company": "snk",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "S098",
+    "name": "Lee Rekka",
+    "type": "character",
+    "company": "snk",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "S099",
+    "name": "Zantetsu",
+    "type": "character",
+    "company": "snk",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "S100",
+    "name": "Shigen",
+    "type": "character",
+    "company": "snk",
+    "skill": "Steel Bulb: Cancels extra damage when he counter-attacks a Unified attack.",
+    "skill_spanish": "Anula el daño cuando este personaje contraataca un United Attack."
+  },
+  {
+    "id": "S101",
+    "name": "Kagami",
+    "type": "character",
+    "company": "snk",
+    "skill": "Phoenix: KO this character and get 100 HP for each card in hand.",
+    "skill_spanish": "Noquea este personaje. Te da 100 HPs por cada carta en tu mano."
+  },
+  {
+    "id": "S102",
+    "name": "Hibiki",
+    "type": "character",
+    "company": "snk",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "S103",
+    "name": "Setsuna",
+    "type": "character",
+    "company": "snk",
+    "skill": "Life Sign: Must discard any character card from your hand or KO Setsuna.",
+    "skill_spanish": "Toma una carta de personaje de tu mano y descartala (noquea a este personaje si no hay uno disponible)."
+  },
+  {
+    "id": "S104",
+    "name": "The Wanderer",
+    "type": "character",
+    "company": "snk",
+    "skill": "Change: Set this card's BP to the same as any card in the enemy's ring.",
+    "skill_spanish": "Los BP igualan a los de un personaje rival. Solo valido cuando el personaje esta en el ring del rival."
+  },
+  {
+    "id": "S105",
+    "name": "Akari",
+    "type": "character",
+    "company": "snk",
+    "skill": "Ponta Leaf: Discard a character from your hand. Akari's BP is that of the card.",
+    "skill_spanish": "Elegi un personaje de tu mano. Los BP de Akari igualan a los de ese personaje."
+  },
+  {
+    "id": "S106",
+    "name": "Hayate",
+    "type": "character",
+    "company": "snk",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "S107",
+    "name": "Carol",
+    "type": "character",
+    "company": "snk",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "S108",
+    "name": "Rosa",
+    "type": "character",
+    "company": "snk",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "S109",
+    "name": "Kim Sue Il",
+    "type": "character",
+    "company": "snk",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "S110",
+    "name": "Shishiou",
+    "type": "character",
+    "company": "snk",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "S111",
+    "name": "guy",
+    "type": "character",
+    "company": "snk",
+    "skill": "Lonely Ring: Add 200 BP to him each time he attacks alone.",
+    "skill_spanish": "Los BP aumentan 200 puntos cuando este personaje ataca solo."
+  },
+  {
+    "id": "S112",
+    "name": "Takato",
+    "type": "character",
+    "company": "snk",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "S113",
+    "name": "Rob Python",
+    "type": "character",
+    "company": "snk",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "S114",
+    "name": "Eri",
+    "type": "character",
+    "company": "snk",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "S115",
+    "name": "Tarma",
+    "type": "character",
+    "company": "snk",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "S116",
+    "name": "Marco",
+    "type": "character",
+    "company": "snk",
+    "skill": "Enemy Chaser: Discard your hand. Every character except Marco receives 100 damage for each card discarded.",
+    "skill_spanish": "Descarta tu mano. Todos los personajes excepto este reciben 100 puntos de daño por cada carta."
+  },
+  {
+    "id": "S117",
+    "name": "Fio",
+    "type": "character",
+    "company": "snk",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "S118",
+    "name": "Roddy",
+    "type": "character",
+    "company": "snk",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "S119",
+    "name": "Cathy",
+    "type": "character",
+    "company": "snk",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "S120",
+    "name": "Athena",
+    "type": "character",
+    "company": "snk",
+    "skill": "Flame Sword: This character does 600 damage when directly attacking your opponent, regardless of this card's BP.",
+    "skill_spanish": "Este personaje siempre hace 600 puntos de daño al atacar directamente al rival."
+  },
+  {
+    "id": "C001",
+    "name": "Ryu",
+    "type": "character",
+    "company": "capcom",
+    "skill": "S.Hado-Ken",
+    "skill_spanish": "Toma una carta AC de tu mano y descartala. Hace 500 puntos de daño a un personaje."
+  },
+  {
+    "id": "C002",
+    "name": "Ken",
+    "type": "character",
+    "company": "capcom",
+    "skill": "Rage Wave",
+    "skill_spanish": "Evita que el personaje entre en Freeze Phase, aun si ataca."
+  },
+  {
+    "id": "C003",
+    "name": "Chun-Li",
+    "type": "character",
+    "company": "capcom",
+    "skill": "S.B. Kick",
+    "skill_spanish": "Usa todo el SP. Los BP de todos los personajes (menos este) se vuelven 100."
+  },
+  {
+    "id": "C004",
+    "name": "Guile",
+    "type": "character",
+    "company": "capcom",
+    "skill": "Somersault Kick",
+    "skill_spanish": "Neutraliza todas las habilidades Triangulo."
+  },
+  {
+    "id": "C005",
+    "name": "E. Honda",
+    "type": "character",
+    "company": "capcom",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "C006",
+    "name": "Blanka",
+    "type": "character",
+    "company": "capcom",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "C007",
+    "name": "Dhalsim",
+    "type": "character",
+    "company": "capcom",
+    "skill": "Enlightenment",
+    "skill_spanish": "Mira la carta de arriba del mazo. Puede ser puesta al fondo del mismo."
+  },
+  {
+    "id": "C008",
+    "name": "Zangief",
+    "type": "character",
+    "company": "capcom",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "C009",
+    "name": "Balrog",
+    "type": "character",
+    "company": "capcom",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "C010",
+    "name": "Vega",
+    "type": "character",
+    "company": "capcom",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "C011",
+    "name": "Sagat",
+    "type": "character",
+    "company": "capcom",
+    "skill": "True Power",
+    "skill_spanish": "Cada jugador descarta todas las cartas AC de su mano despues de mostrarla al rival."
+  },
+  {
+    "id": "C012",
+    "name": "M. Bison",
+    "type": "character",
+    "company": "capcom",
+    "skill": "Evil Charisma",
+    "skill_spanish": "Mezcla el mano despues de añadir una carta de Juni y una de Juli a tu mano."
+  },
+  {
+    "id": "C013",
+    "name": "Dee Jay",
+    "type": "character",
+    "company": "capcom",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "C014",
+    "name": "T. Hawk",
+    "type": "character",
+    "company": "capcom",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "C015",
+    "name": "Fei-Long",
+    "type": "character",
+    "company": "capcom",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "C016",
+    "name": "Cammy",
+    "type": "character",
+    "company": "capcom",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "C017",
+    "name": "Cammy(A)",
+    "type": "character",
+    "company": "capcom",
+    "skill": "Spy",
+    "skill_spanish": "Mira la carta de arriba del mazo rival. Puede ser puesta al fondo de su mazo."
+  },
+  {
+    "id": "C018",
+    "name": "Akuma",
+    "type": "character",
+    "company": "capcom",
+    "skill": "Shun-Goku-Satsu",
+    "skill_spanish": "Noquea un personaje."
+  },
+  {
+    "id": "C019",
+    "name": "Ryu(A)",
+    "type": "character",
+    "company": "capcom",
+    "skill": "Hado-Ken",
+    "skill_spanish": "Toma una carta AC de tu mano y descartala. Hace 200 puntos de daño a un personaje."
+  },
+  {
+    "id": "C020",
+    "name": "Chun-Li(A)",
+    "type": "character",
+    "company": "capcom",
+    "skill": "Sorry!",
+    "skill_spanish": "Mira hasta 3 cartas del mazo rival. Elegi 2 y ponelas en la pila de descarte del rival."
+  },
+  {
+    "id": "C021",
+    "name": "Guy",
+    "type": "character",
+    "company": "capcom",
+    "skill": "Haya-Gake",
+    "skill_spanish": "Desactiva el contraataque cuando el rival tiene un o ningun personaje."
+  },
+  {
+    "id": "C022",
+    "name": "Rose",
+    "type": "character",
+    "company": "capcom",
+    "skill": "Tarot Card",
+    "skill_spanish": "Despues de tomar 4 cartas, descarta 3 de tu mano."
+  },
+  {
+    "id": "C023",
+    "name": "Charlie",
+    "type": "character",
+    "company": "capcom",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "C024",
+    "name": "Sodom",
+    "type": "character",
+    "company": "capcom",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "C025",
+    "name": "Birdie",
+    "type": "character",
+    "company": "capcom",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "C026",
+    "name": "Adon",
+    "type": "character",
+    "company": "capcom",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "C027",
+    "name": "Dan",
+    "type": "character",
+    "company": "capcom",
+    "skill": "What Gives?",
+    "skill_spanish": "Baja el SP del rival 6 puntos."
+  },
+  {
+    "id": "C028",
+    "name": "Sakura",
+    "type": "character",
+    "company": "capcom",
+    "skill": "Sakura Fight",
+    "skill_spanish": "Duplica su BP si tu vida esta en 1000 HP o menos."
+  },
+  {
+    "id": "C029",
+    "name": "Gen",
+    "type": "character",
+    "company": "capcom",
+    "skill": "Changing School",
+    "skill_spanish": "Mezcla el mazo despues de devolver todas las cartas AC descartadas al mismo."
+  },
+  {
+    "id": "C030",
+    "name": "Rolento",
+    "type": "character",
+    "company": "capcom",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "C031",
+    "name": "Karin",
+    "type": "character",
+    "company": "capcom",
+    "skill": "Hou-Shou",
+    "skill_spanish": "Baja la vida del enemigo 200 puntos cuando este personaje es contraatacado."
+  },
+  {
+    "id": "C032",
+    "name": "R. Mika",
+    "type": "character",
+    "company": "capcom",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "C033",
+    "name": "Juni",
+    "type": "character",
+    "company": "capcom",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "C034",
+    "name": "Juli",
+    "type": "character",
+    "company": "capcom",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "C035",
+    "name": "Alex",
+    "type": "character",
+    "company": "capcom",
+    "skill": "S.Headbutt",
+    "skill_spanish": "Cuando este personaje daña al enemigo, este no puede usar cartas AC durante su proximo turno."
+  },
+  {
+    "id": "C036",
+    "name": "Yun",
+    "type": "character",
+    "company": "capcom",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "C037",
+    "name": "Yang",
+    "type": "character",
+    "company": "capcom",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "C038",
+    "name": "Sean",
+    "type": "character",
+    "company": "capcom",
+    "skill": "Sore Loser",
+    "skill_spanish": "Toma una carta si tu mano tiene menos cartas que la del rival."
+  },
+  {
+    "id": "C039",
+    "name": "Oro",
+    "type": "character",
+    "company": "capcom",
+    "skill": "Tengu Stone",
+    "skill_spanish": "Aumenta 100 BPs cada vez que el rival añade una carta a su mano."
+  },
+  {
+    "id": "C040",
+    "name": "Elena",
+    "type": "character",
+    "company": "capcom",
+    "skill": "Healing",
+    "skill_spanish": "Elegi una carta AC de tu mano y descartala. Tu HP aumenta 300 puntos."
+  },
+  {
+    "id": "C041",
+    "name": "Ibuki",
+    "type": "character",
+    "company": "capcom",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "C042",
+    "name": "Necro",
+    "type": "character",
+    "company": "capcom",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "C043",
+    "name": "Makoto",
+    "type": "character",
+    "company": "capcom",
+    "skill": "Yell!",
+    "skill_spanish": "Anula el daño cuando este personaje contraataca un United Attack."
+  },
+  {
+    "id": "C044",
+    "name": "Q",
+    "type": "character",
+    "company": "capcom",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "C045",
+    "name": "Twelve",
+    "type": "character",
+    "company": "capcom",
+    "skill": "X.C.O.P.Y",
+    "skill_spanish": "Cuando este personaje contraataca, el BP iguala al del personaje rival."
+  },
+  {
+    "id": "C046",
+    "name": "Remy",
+    "type": "character",
+    "company": "capcom",
+    "skill": "Revenge",
+    "skill_spanish": "Ambos personajes pierden un SP por cada carta en su mano al comenzar un turno."
+  },
+  {
+    "id": "C047",
+    "name": "Retsu",
+    "type": "character",
+    "company": "capcom",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "C048",
+    "name": "Lee",
+    "type": "character",
+    "company": "capcom",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "C049",
+    "name": "Evil Ryu",
+    "type": "character",
+    "company": "capcom",
+    "skill": "Evil Energy",
+    "skill_spanish": "Noquea un personaje en Freeze Phase."
+  },
+  {
+    "id": "C050",
+    "name": "Demitri",
+    "type": "character",
+    "company": "capcom",
+    "skill": "Midnight Bliss",
+    "skill_spanish": "Noquea un personaje tuyo. Toma una carta."
+  },
+  {
+    "id": "C051",
+    "name": "Morrigan",
+    "type": "character",
+    "company": "capcom",
+    "skill": "Life Sucker",
+    "skill_spanish": "Ganas HPs iguales al daño que Morrigan hace al enemigo."
+  },
+  {
+    "id": "C052",
+    "name": "Morrigan(P)",
+    "type": "character",
+    "company": "capcom",
+    "skill": "Goodnight Kiss",
+    "skill_spanish": "Noquea un personaje tuyo. Te aumenta 8 SPs."
+  },
+  {
+    "id": "C053",
+    "name": "J. Talbain",
+    "type": "character",
+    "company": "capcom",
+    "skill": "Seething Blood",
+    "skill_spanish": "Aumenta o disminuye 300 BP (al azar)."
+  },
+  {
+    "id": "C054",
+    "name": "L. Raptor",
+    "type": "character",
+    "company": "capcom",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "C055",
+    "name": "Victor",
+    "type": "character",
+    "company": "capcom",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "C056",
+    "name": "Felicia",
+    "type": "character",
+    "company": "capcom",
+    "skill": "Sidekick Art",
+    "skill_spanish": "Toma una carta AC al azar del mazo."
+  },
+  {
+    "id": "C057",
+    "name": "Sasquatch",
+    "type": "character",
+    "company": "capcom",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "C058",
+    "name": "Bishamon",
+    "type": "character",
+    "company": "capcom",
+    "skill": "Regretful Lop",
+    "skill_spanish": "Noquea todos los otros personajes en tu ring. Los BP aumentan 300 por cada personaje noqueado."
+  },
+  {
+    "id": "C059",
+    "name": "Anakaris",
+    "type": "character",
+    "company": "capcom",
+    "skill": "J.O.T.P.",
+    "skill_spanish": "Todos los personajes pierden las habilidades (incluyendo a este)."
+  },
+  {
+    "id": "C060",
+    "name": "Rikuo",
+    "type": "character",
+    "company": "capcom",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "C061",
+    "name": "Huitzil",
+    "type": "character",
+    "company": "capcom",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "C062",
+    "name": "Pyron",
+    "type": "character",
+    "company": "capcom",
+    "skill": "Cosmo Power",
+    "skill_spanish": "Tu SP aumenta 3 puntos al final de tu turno si es menor que el SP del rival."
+  },
+  {
+    "id": "C063",
+    "name": "Hsien-Ko",
+    "type": "character",
+    "company": "capcom",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "C064",
+    "name": "Donovan",
+    "type": "character",
+    "company": "capcom",
+    "skill": "Change Immortal",
+    "skill_spanish": "Toma una carta y descartala. El BP sube 300 puntos."
+  },
+  {
+    "id": "C065",
+    "name": "Jedah",
+    "type": "character",
+    "company": "capcom",
+    "skill": "P.D.C",
+    "skill_spanish": "Toma una carta cuando este personaje daña al enemigo."
+  },
+  {
+    "id": "C066",
+    "name": "B.B.Hood",
+    "type": "character",
+    "company": "capcom",
+    "skill": "Apple for you",
+    "skill_spanish": "Noquea a un personaje enemigo. Devolve esta carta al mazo y mezclalo."
+  },
+  {
+    "id": "C067",
+    "name": "Q-Bee",
+    "type": "character",
+    "company": "capcom",
+    "skill": "Plus B",
+    "skill_spanish": "Mezcla el mazo una vez que tengas todas las cartas \"Q-Bee\" en tu mano."
+  },
+  {
+    "id": "C068",
+    "name": "Lilith",
+    "type": "character",
+    "company": "capcom",
+    "skill": "Becoming One",
+    "skill_spanish": "Mezcla el mazo despues de que todos los personajes descartados vuelvan al mazo."
+  },
+  {
+    "id": "C069",
+    "name": "Hayato",
+    "type": "character",
+    "company": "capcom",
+    "skill": "Ashura",
+    "skill_spanish": "Descarta todas las cartas AC de tu mano. Gana 200 BP por cada carta."
+  },
+  {
+    "id": "C070",
+    "name": "B.Hayato",
+    "type": "character",
+    "company": "capcom",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "C071",
+    "name": "June",
+    "type": "character",
+    "company": "capcom",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "C072",
+    "name": "Rain",
+    "type": "character",
+    "company": "capcom",
+    "skill": "Back Off",
+    "skill_spanish": "Devolve un personaje a tu mano (o este personaje si no hay otro)."
+  },
+  {
+    "id": "C073",
+    "name": "Jin Saotome",
+    "type": "character",
+    "company": "capcom",
+    "skill": "S.Dynamite",
+    "skill_spanish": "Noquea a este personaje y a un personaje rival."
+  },
+  {
+    "id": "C074",
+    "name": "Blodia",
+    "type": "character",
+    "company": "capcom",
+    "skill": "Energy Cost",
+    "skill_spanish": "Gasta 10 SPs. Si el SP es menor a 10, este personaje es noqueado."
+  },
+  {
+    "id": "C075",
+    "name": "Zero Akuma",
+    "type": "character",
+    "company": "capcom",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "C076",
+    "name": "Leo",
+    "type": "character",
+    "company": "capcom",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "C077",
+    "name": "Kenji",
+    "type": "character",
+    "company": "capcom",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "C078",
+    "name": "Tessa",
+    "type": "character",
+    "company": "capcom",
+    "skill": "Solar Cane",
+    "skill_spanish": "No se gasta SP al usar una carta AC despues de usar esta habilidad (solo por este turno)."
+  },
+  {
+    "id": "C079",
+    "name": "Al & Iven",
+    "type": "character",
+    "company": "capcom",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "C080",
+    "name": "Mai Ling",
+    "type": "character",
+    "company": "capcom",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "C081",
+    "name": "Batsu",
+    "type": "character",
+    "company": "capcom",
+    "skill": "Boiling Blood",
+    "skill_spanish": "Todos los personajes del ring pueden usar habilidades (Cuadrado) en este turno."
+  },
+  {
+    "id": "C082",
+    "name": "Kyosuke",
+    "type": "character",
+    "company": "capcom",
+    "skill": "Cool",
+    "skill_spanish": "Baja el costo de las cartas AC de cada jugador 2 puntos."
+  },
+  {
+    "id": "C083",
+    "name": "Hinata",
+    "type": "character",
+    "company": "capcom",
+    "skill": "Go for it!",
+    "skill_spanish": "Aumenta el BP de un personaje 200 puntos."
+  },
+  {
+    "id": "C084",
+    "name": "akira",
+    "type": "character",
+    "company": "capcom",
+    "skill": "Brother Search",
+    "skill_spanish": "Busca en el mazo la primera carta AC, la añade a la mano y descarta las cartas anteriores a la carta AC."
+  },
+  {
+    "id": "C085",
+    "name": "Akira",
+    "type": "character",
+    "company": "capcom",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "C086",
+    "name": "Daigo",
+    "type": "character",
+    "company": "capcom",
+    "skill": "Finish It!",
+    "skill_spanish": "El BP se duplica cuando hay 3 personajes en el ring rival."
+  },
+  {
+    "id": "C087",
+    "name": "Kyoko",
+    "type": "character",
+    "company": "capcom",
+    "skill": "Massage",
+    "skill_spanish": "Termina la Freeze Phase para todos los personajes en tu ring."
+  },
+  {
+    "id": "C088",
+    "name": "Hideo",
+    "type": "character",
+    "company": "capcom",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "C089",
+    "name": "Falcon",
+    "type": "character",
+    "company": "capcom",
+    "skill": "Power Stone",
+    "skill_spanish": "Descarta al azar una carta de tu mano. Le da a un personaje tuyo 300 BPs."
+  },
+  {
+    "id": "C090",
+    "name": "Ayame",
+    "type": "character",
+    "company": "capcom",
+    "skill": "Ohka-Gakure",
+    "skill_spanish": "Al comenzar tu turno, devolve a este personaje al mazo y mezclalo."
+  },
+  {
+    "id": "C091",
+    "name": "Wang Tang",
+    "type": "character",
+    "company": "capcom",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "C092",
+    "name": "Ryoma",
+    "type": "character",
+    "company": "capcom",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "C093",
+    "name": "Rouge",
+    "type": "character",
+    "company": "capcom",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "C094",
+    "name": "Hiryu",
+    "type": "character",
+    "company": "capcom",
+    "skill": "Cypher",
+    "skill_spanish": "Noquea a un personaje que este recibiendo back-up."
+  },
+  {
+    "id": "C095",
+    "name": "Option",
+    "type": "character",
+    "company": "capcom",
+    "skill": "Support",
+    "skill_spanish": "Le da back-up a todos los personajes en el ring en este turno. (O sea que podes darle un backup a alguien que acaba de entrar)."
+  },
+  {
+    "id": "C096",
+    "name": "Cody",
+    "type": "character",
+    "company": "capcom",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "C097",
+    "name": "Haggar",
+    "type": "character",
+    "company": "capcom",
+    "skill": "Spinning Lariat",
+    "skill_spanish": "Mezcla los mazos despues de devolver a todos los personajes (incluyendo a este) al mazo correspondiente."
+  },
+  {
+    "id": "C098",
+    "name": "Damnd",
+    "type": "character",
+    "company": "capcom",
+    "skill": "Whistle",
+    "skill_spanish": "Toma una carta de personaje al azar de tu mano y la añade a tu mano."
+  },
+  {
+    "id": "C099",
+    "name": "C.Commando",
+    "type": "character",
+    "company": "capcom",
+    "skill": "C.Corridor",
+    "skill_spanish": "Le da 400 puntos de daño a todos los personajes en Freeze Phase (incluyendo a este)."
+  },
+  {
+    "id": "C100",
+    "name": "G.The Ninja",
+    "type": "character",
+    "company": "capcom",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "C101",
+    "name": "M.The Knife",
+    "type": "character",
+    "company": "capcom",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "C102",
+    "name": "Baby Head",
+    "type": "character",
+    "company": "capcom",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "C103",
+    "name": "Leon",
+    "type": "character",
+    "company": "capcom",
+    "skill": "Confinement",
+    "skill_spanish": "Detiene el uso de cartas AC durante el proximo turno rival."
+  },
+  {
+    "id": "C104",
+    "name": "Claire",
+    "type": "character",
+    "company": "capcom",
+    "skill": "Decoy",
+    "skill_spanish": "Noquea a este personaje. Toma una carta de personaje al azar del mazo."
+  },
+  {
+    "id": "C105",
+    "name": "Zombie",
+    "type": "character",
+    "company": "capcom",
+    "skill": "Resident Evil",
+    "skill_spanish": "Noquea a este personaje. Convierte a un personaje en Zombie."
+  },
+  {
+    "id": "C106",
+    "name": "Jill",
+    "type": "character",
+    "company": "capcom",
+    "skill": "Beretta",
+    "skill_spanish": "Le hace 100 puntos de daño a un personaje rival o al rival."
+  },
+  {
+    "id": "C107",
+    "name": "Mega Man",
+    "type": "character",
+    "company": "capcom",
+    "skill": "Enemy ability",
+    "skill_spanish": "Roba la habilidad de otro personaje."
+  },
+  {
+    "id": "C108",
+    "name": "Roll",
+    "type": "character",
+    "company": "capcom",
+    "skill": "Roll Buster",
+    "skill_spanish": "Baja la vida de todos los personajes (incluyendo este) 200 puntos."
+  },
+  {
+    "id": "C109",
+    "name": "Rush",
+    "type": "character",
+    "company": "capcom",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "C110",
+    "name": "Proto Man",
+    "type": "character",
+    "company": "capcom",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "C111",
+    "name": "Mega Man X",
+    "type": "character",
+    "company": "capcom",
+    "skill": "Parts Change",
+    "skill_spanish": "Descarta una carta AC de tu mano. Toma 2 cartas del mazo."
+  },
+  {
+    "id": "C112",
+    "name": "Zero",
+    "type": "character",
+    "company": "capcom",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "C113",
+    "name": "Arthur",
+    "type": "character",
+    "company": "capcom",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "C114",
+    "name": "Red Arremer",
+    "type": "character",
+    "company": "capcom",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "C115",
+    "name": "Lucifer",
+    "type": "character",
+    "company": "capcom",
+    "skill": "Sacrifice",
+    "skill_spanish": "Noquea un personaje de tu ring. Dale los BP de daño a otro personaje."
+  },
+  {
+    "id": "C116",
+    "name": "Ryu(B)",
+    "type": "character",
+    "company": "capcom",
+    "skill": "Transform",
+    "skill_spanish": "Baja la vida de todos los personajes rivales 100 puntos."
+  },
+  {
+    "id": "C117",
+    "name": "Nina",
+    "type": "character",
+    "company": "capcom",
+    "skill": "Wings",
+    "skill_spanish": "Desactiva el contraataque enemigo cuando te quedas sin cartas en la mano."
+  },
+  {
+    "id": "C118",
+    "name": "Michelle",
+    "type": "character",
+    "company": "capcom",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "C119",
+    "name": "Saki",
+    "type": "character",
+    "company": "capcom",
+    "skill": "Stand By",
+    "skill_spanish": "Elegi una carta de personaje del mazo. Despues de mezclarlo, pone esa carta arriba de todo."
+  },
+  {
+    "id": "C120",
+    "name": "Mech Zangief",
+    "type": "character",
+    "company": "capcom",
+    "skill": null,
+    "skill_spanish": null
+  },
+  {
+    "id": "A001",
+    "name": "FIGHT!",
+    "type": "action",
+    "company": null,
+    "skill": null,
+    "skill_spanish": "Detiene la Freeze Phase de todos los personajes en tu ring."
+  },
+  {
+    "id": "A002",
+    "name": "Lightning",
+    "type": "action",
+    "company": null,
+    "skill": null,
+    "skill_spanish": "Protege a todos los personajes de tu mazo de la Freeze Phase, incluso despues de ataques (o uniones)."
+  },
+  {
+    "id": "A003",
+    "name": "Double",
+    "type": "action",
+    "company": null,
+    "skill": null,
+    "skill_spanish": "Mantiene a un personaje rival (que ya este en Freeze Phase) congelado para el siguente turno."
+  },
+  {
+    "id": "A004",
+    "name": "Puppet",
+    "type": "action",
+    "company": null,
+    "skill": null,
+    "skill_spanish": "Libera a un personaje de la Freeze Phase, o hace que otro la contraiga."
+  },
+  {
+    "id": "A005",
+    "name": "Escape",
+    "type": "action",
+    "company": null,
+    "skill": null,
+    "skill_spanish": "Devuelve un personaje tuyo a tu mano."
+  },
+  {
+    "id": "A006",
+    "name": "Peacemaker",
+    "type": "action",
+    "company": null,
+    "skill": null,
+    "skill_spanish": "Devuelve un personaje tuyo y uno rival a sus respectivas manos."
+  },
+  {
+    "id": "A007",
+    "name": "Reparation",
+    "type": "action",
+    "company": null,
+    "skill": null,
+    "skill_spanish": "Devuelve un personaje (cualquiera) a su mano."
+  },
+  {
+    "id": "A008",
+    "name": "School's Out",
+    "type": "action",
+    "company": null,
+    "skill": null,
+    "skill_spanish": "Devuelve a todos los personajes a sus manos."
+  },
+  {
+    "id": "A009",
+    "name": "Cover Fire",
+    "type": "action",
+    "company": null,
+    "skill": null,
+    "skill_spanish": "Baja la vida de un personaje 300 puntos."
+  },
+  {
+    "id": "A010",
+    "name": "Bopper",
+    "type": "action",
+    "company": null,
+    "skill": null,
+    "skill_spanish": "Noquea a un personaje tuyo. Los BPs de daño se le dan a otro personaje."
+  },
+  {
+    "id": "A011",
+    "name": "Chaos",
+    "type": "action",
+    "company": null,
+    "skill": null,
+    "skill_spanish": "Noquea a un personaje tuyo. La vida de todos los personajes baja 300 puntos."
+  },
+  {
+    "id": "A012",
+    "name": "Grenade",
+    "type": "action",
+    "company": null,
+    "skill": null,
+    "skill_spanish": "Baja la vida del enemigo 300 puntos."
+  },
+  {
+    "id": "A013",
+    "name": "Mega Crush",
+    "type": "action",
+    "company": null,
+    "skill": null,
+    "skill_spanish": "Baja la vida de todos los personajes 500 puntos."
+  },
+  {
+    "id": "A014",
+    "name": "Earth's Pike",
+    "type": "action",
+    "company": null,
+    "skill": null,
+    "skill_spanish": "Baja la vida del enemigo 500 puntos."
+  },
+  {
+    "id": "A015",
+    "name": "Break Up",
+    "type": "action",
+    "company": null,
+    "skill": null,
+    "skill_spanish": "Noquea a todos los personajes que tengan back-up."
+  },
+  {
+    "id": "A016",
+    "name": "Nothingness",
+    "type": "action",
+    "company": null,
+    "skill": null,
+    "skill_spanish": "Noquea a todos los personajes con 400 BPs o menos."
+  },
+  {
+    "id": "A017",
+    "name": "Double KO",
+    "type": "action",
+    "company": null,
+    "skill": null,
+    "skill_spanish": "Noquea a un personaje tuyo y a uno rival."
+  },
+  {
+    "id": "A018",
+    "name": "Seraphic W",
+    "type": "action",
+    "company": null,
+    "skill": null,
+    "skill_spanish": "Noquea a todos los personajes con 500 BP o mas."
+  },
+  {
+    "id": "A019",
+    "name": "Fate Duel",
+    "type": "action",
+    "company": null,
+    "skill": null,
+    "skill_spanish": "Elegi a un personaje tuyo y a uno rival, y noquea a todos los restantes."
+  },
+  {
+    "id": "A020",
+    "name": "Slaughter",
+    "type": "action",
+    "company": null,
+    "skill": null,
+    "skill_spanish": "Noquea a todos los personajes."
+  },
+  {
+    "id": "A021",
+    "name": "Raw Shield",
+    "type": "action",
+    "company": null,
+    "skill": null,
+    "skill_spanish": "Noquea a un personaje tuyo. El BP que tenia se suma a tu vida."
+  },
+  {
+    "id": "A022",
+    "name": "Grace",
+    "type": "action",
+    "company": null,
+    "skill": null,
+    "skill_spanish": "Te da 500 HPs."
+  },
+  {
+    "id": "A023",
+    "name": "Abduction",
+    "type": "action",
+    "company": null,
+    "skill": null,
+    "skill_spanish": "Noquea a X personajes. Suma 2 SPs por cada personaje noqueado."
+  },
+  {
+    "id": "A024",
+    "name": "Psyche UP!",
+    "type": "action",
+    "company": null,
+    "skill": null,
+    "skill_spanish": "Suma 5 SPs."
+  },
+  {
+    "id": "A025",
+    "name": "HEY! HEY!",
+    "type": "action",
+    "company": null,
+    "skill": null,
+    "skill_spanish": "Reduce el SP de cada jugador a 0."
+  },
+  {
+    "id": "A026",
+    "name": "Heritage",
+    "type": "action",
+    "company": null,
+    "skill": null,
+    "skill_spanish": "Noquea a X personajes. Toma una carta por cada personaje noqueado."
+  },
+  {
+    "id": "A027",
+    "name": "Best Shot",
+    "type": "action",
+    "company": null,
+    "skill": null,
+    "skill_spanish": "Mira las 3 cartas de arriba del mazo. Pone una en tu mano y descarta el resto."
+  },
+  {
+    "id": "A028",
+    "name": "Lucky Kitty",
+    "type": "action",
+    "company": null,
+    "skill": null,
+    "skill_spanish": "Toma dos cartas."
+  },
+  {
+    "id": "A029",
+    "name": "Round 2",
+    "type": "action",
+    "company": null,
+    "skill": null,
+    "skill_spanish": "Despues de descartar tu mano, toma cinco cartas."
+  },
+  {
+    "id": "A030",
+    "name": "Awakening",
+    "type": "action",
+    "company": null,
+    "skill": null,
+    "skill_spanish": "Aumenta el BP de un personaje 300 puntos."
+  },
+  {
+    "id": "A031",
+    "name": "Morph",
+    "type": "action",
+    "company": null,
+    "skill": null,
+    "skill_spanish": "Cambia el BP de un personaje al de la carta de arriba del mazo enemigo (noquea al personaje si hay una carta AC arriba)."
+  },
+  {
+    "id": "A032",
+    "name": "Showtime",
+    "type": "action",
+    "company": null,
+    "skill": null,
+    "skill_spanish": "Aumenta el BP de todos los personajes de tu ring 200 puntos."
+  },
+  {
+    "id": "A033",
+    "name": "ESP",
+    "type": "action",
+    "company": null,
+    "skill": null,
+    "skill_spanish": "Elegi a un personaje con habilidad [] (cuadrado). Uno de tus personajes gana esa habilidad."
+  },
+  {
+    "id": "A034",
+    "name": "Substitute",
+    "type": "action",
+    "company": null,
+    "skill": null,
+    "skill_spanish": "Elegi personajes con habilidades e intercambialas."
+  },
+  {
+    "id": "A035",
+    "name": "Curse",
+    "type": "action",
+    "company": null,
+    "skill": null,
+    "skill_spanish": "Todos los personajes ganan una habilidad de las que hay en el juego."
+  },
+  {
+    "id": "A036",
+    "name": "Stifler",
+    "type": "action",
+    "company": null,
+    "skill": null,
+    "skill_spanish": "Mira la mano rival. Elegi una carta y ponela en la pila de descarte del rival."
+  },
+  {
+    "id": "A037",
+    "name": "Storm Rush",
+    "type": "action",
+    "company": null,
+    "skill": null,
+    "skill_spanish": "Cada jugador descarta todos los personajes en su mano despues de mostrarla al enemigo."
+  },
+  {
+    "id": "A038",
+    "name": "Pride",
+    "type": "action",
+    "company": null,
+    "skill": null,
+    "skill_spanish": "Despues de que el jugador con mas cartas en la mano las descarta, toma la misma cantidad que tiene el otro jugador."
+  },
+  {
+    "id": "A039",
+    "name": "Mischief",
+    "type": "action",
+    "company": null,
+    "skill": null,
+    "skill_spanish": "Despues de ver las 3 cartas de arriba de tu mazo, o el mazo rival, ordenalas en cualquier orden."
+  },
+  {
+    "id": "A040",
+    "name": "No Tricks",
+    "type": "action",
+    "company": null,
+    "skill": null,
+    "skill_spanish": "Descarta todas las cartas AC del mazo. Mezcla despues de eso."
+  },
+  {
+    "id": "A041",
+    "name": "Makeover",
+    "type": "action",
+    "company": null,
+    "skill": null,
+    "skill_spanish": "Devolve todas las cartas de tu mano al mazo. Despues de mezclar, toma el mismo numero de cartas devueltas mas una."
+  },
+  {
+    "id": "A042",
+    "name": "Pester",
+    "type": "action",
+    "company": null,
+    "skill": null,
+    "skill_spanish": "Toma 3 cartas del mazo rival y ponelas en su pila de descarte."
+  },
+  {
+    "id": "A043",
+    "name": "Management",
+    "type": "action",
+    "company": null,
+    "skill": null,
+    "skill_spanish": "Elegi una carta AC del mazo. Despues de mezclar, pone esa carta arriba de todo."
+  },
+  {
+    "id": "A044",
+    "name": "Last Resort",
+    "type": "action",
+    "company": null,
+    "skill": null,
+    "skill_spanish": "Toma 5 cartas del mazo y ordenalas como quieras. Descarta las otras cartas del mazo y de la mano."
+  },
+  {
+    "id": "A045",
+    "name": "Roulette",
+    "type": "action",
+    "company": null,
+    "skill": null,
+    "skill_spanish": "Cambia la carta de arriba del mazo de tu rival a una distinta."
+  },
+  {
+    "id": "A046",
+    "name": "Shopping",
+    "type": "action",
+    "company": null,
+    "skill": null,
+    "skill_spanish": "Toma 3 cartas descartadas y devolvelas al mazo. Despues de mezclar, toma una carta."
+  },
+  {
+    "id": "A047",
+    "name": "Laundry",
+    "type": "action",
+    "company": null,
+    "skill": null,
+    "skill_spanish": "Despues de devolver todas las cartas descartadas al mazo, mezclalo."
+  },
+  {
+    "id": "A048",
+    "name": "Study",
+    "type": "action",
+    "company": null,
+    "skill": null,
+    "skill_spanish": "Toma una carta AC de la pila de descarte y sumala a tu mano."
+  },
+  {
+    "id": "A049",
+    "name": "Revive",
+    "type": "action",
+    "company": null,
+    "skill": null,
+    "skill_spanish": "Toma un personaje de la pila de descarte y ponela en tu mano."
+  },
+  {
+    "id": "A050",
+    "name": "Emulate",
+    "type": "action",
+    "company": null,
+    "skill": null,
+    "skill_spanish": "Elegi una carta AC de la pila de descarte del rival (excepto otra Emulate). Esta carta copia el efecto de la carta elegida."
+  },
+  {
+    "id": "A051",
+    "name": "Activate!",
+    "type": "action",
+    "company": null,
+    "skill": null,
+    "skill_spanish": "Durante este turno, un personaje con back-up lo tiene de forma ilimitada. (Eso dice literalmente, quiere decir que podes hacer mas de un backup en el mismo turno al mismo personaje)"
+  },
+  {
+    "id": "A052",
+    "name": "Tooptadon",
+    "type": "action",
+    "company": null,
+    "skill": null,
+    "skill_spanish": "Durante este turno, los ataques \"Unite 2\" no gastan SPs, y los \"Unite 3\" gastan 5 SPs."
+  },
+  {
+    "id": "A053",
+    "name": "SP Partner",
+    "type": "action",
+    "company": null,
+    "skill": null,
+    "skill_spanish": "Los personajes se pueden traer de nuevo al ring despues de aparecer en este turno. (Aparentemente quiere decir que se puede poner mas de un personaje por turno)"
+  },
+  {
+    "id": "A054",
+    "name": "Synchro",
+    "type": "action",
+    "company": null,
+    "skill": null,
+    "skill_spanish": "Cada jugador elige una carta del mazo del otro. Se quedan esta carta hasta el final del partido."
+  },
+  {
+    "id": "A055",
+    "name": "Indulge",
+    "type": "action",
+    "company": null,
+    "skill": null,
+    "skill_spanish": "El BP de todos los personajes se vuelve 200."
+  },
+  {
+    "id": "A056",
+    "name": "Glare Off",
+    "type": "action",
+    "company": null,
+    "skill": null,
+    "skill_spanish": "Desactiva el ataque de tus personajes y los personajes rivales en este turno y el turno del rival."
+  },
+  {
+    "id": "A057",
+    "name": "Shadow",
+    "type": "action",
+    "company": null,
+    "skill": null,
+    "skill_spanish": "Cambia un personaje por otro en este partido (los personajes que esten haciendo back-up son descartados)."
+  },
+  {
+    "id": "A058",
+    "name": "Tri-Quiz",
+    "type": "action",
+    "company": null,
+    "skill": null,
+    "skill_spanish": "Elegi \"Grenade\", \"Prayer\" o \"Showtime\". Esta carta recibe el efecto elegido. (Dice \"Prayer\", en realidad es Grace)"
+  },
+  {
+    "id": "A059",
+    "name": "Reset Button",
+    "type": "action",
+    "company": null,
+    "skill": null,
+    "skill_spanish": "Noquea a todos tus personajes. Despues de este turno, comienza uno nuevo."
+  },
+  {
+    "id": "A060",
+    "name": "Dregs",
+    "type": "action",
+    "company": null,
+    "skill": null,
+    "skill_spanish": "Mezcla el mazo despues de devolver todas las cartas de tu mano. En este turno, las cartas descartadas van a la mano."
+  }
+]

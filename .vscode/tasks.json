@@ -1,0 +1,13 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "CFC: exportar y validar correccion Album",
+			"type": "shell",
+			"command": "python3 -B scripts/build_rom.py assets/rom-original.ngc && python3 -B - <<'PY'\nimport sys,hashlib\nfrom pathlib import Path\nsys.path.insert(0,'scripts')\nimport probe_state as ps\nfrom analyze_hand import DEFAULT_ROM,ROM_SHA256\nfrom hand_prototype import interface_prototype\ncore=Path.home()/'Library/Application Support/RetroArch/cores/mednafen_ngp_libretro.dylib'\nfolder=Path.home()/'Documents/RetroArch/states/Beetle NeoPop'\nrom=Path('build/rom-original -1.0.0 (8).ngc').read_bytes()\nassert rom==interface_prototype(Path('assets/rom-original.ngc').read_bytes())\nps.interface_prototype=lambda original:rom\nslot3=folder/\"SNK vs. Capcom - Card Fighters' Clash - Capcom Version (USA, Europe).state3\"\nexpected={slot3:'f6fe0169cf3818bab9f75d9376460ca42765ad9b039b78386c1fdc1b370dd4a9',folder/'rom-original -1.0.0 (7).state':'630f19b13be68763fbc016ebd71712b1b9f47b8080adc14de6d5c6d92b41118f',folder/'rom-original -1.0.0.state':'89a5db90e16e4003412de732a09ab784095fd61de0bfbfdcf0b79df986a9450d',folder/'rom-original -1.0.0.state1':'1658732d6fec3b72f64878d53f2f0375017c7ba297e1e9dc7bccd08f3423cfc3'}\nfor label,steps in (('play',('a','right','a','a')),('cancel',('a','down','b','a','b'))):\n out=Path('build/album-final8-hand-'+label)\n ps.probe(core,DEFAULT_ROM,slot3,steps=steps,capture_dir=out,interface=True,settle_frames=30)\n base=Path('build/album-fix-hand-'+label+'-v8-01')\n for image in out.glob('*.png'):assert image.read_bytes()==(base/image.name).read_bytes(),image.name\n print('HAND',label,'identical to v8')\nout=Path('build/album-final8-slot0')\nps.probe(core,DEFAULT_ROM,folder/'rom-original -1.0.0 (7).state',steps=('down','up','b','a','down','up','b','a'),capture_dir=out,interface=True,settle_frames=30)\nfor image in out.glob('*.png'):assert image.read_bytes()==(Path('build/album-fixed-reentry-01')/image.name).read_bytes(),image.name\nfor path,digest in expected.items():assert hashlib.sha256(path.read_bytes()).hexdigest()==digest,path.name\nassert hashlib.sha256(Path('assets/rom-original.ngc').read_bytes()).hexdigest()==ROM_SHA256\nprint('EXPORTED ROM verified: album 9 frames, hand 11 frames, source and all 4 states unchanged')\nPY",
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "test"
+		}
+	]
+}
