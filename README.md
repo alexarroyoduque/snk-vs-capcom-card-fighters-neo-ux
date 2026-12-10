@@ -20,30 +20,30 @@ File/ROM CRC32: 80CE137B
 
 ## How does the original game work?
 
-- Card details are not visible when browsing through cards:
+- Card details are not visible when navigate through your hand:
   - Abilities are not shown.
   - Back-up information is not shown.
 - Full card details can only be viewed after selecting a card.
-- Gameplay feels less fluid due to repeatedly entering and exiting card detail screens.
+- Gameplay feels less fluid due to repeatedly opening and closing card detail screens.
 
 ## What does the patch change in the card hand screen?
 
-- You can browse through cards and view all their information on the same screen.
+- You can navigate between your cards and view all their information on the same screen.
 - Use **Up/Down** to browse the cards in your hand.
-- Browsing refreshes the existing detail without the black close/reopen.
+- Navigation refreshes the existing detail without the black close/reopen.
 - *Back-up* indicators:
   - **Green R:** The card it can *back-up* with is already in your ring.
   - **Blue dot:** The card it can *back-up* with is in your hand but has not yet been played onto the Ring.
-  - These indicators eliminate the need to mentally keep track of possible combinations.
+  - These markers make it easier to keep track of possible combinations.
 - Available SP remains visible.
 
 ## What changes in the shop?
 
-- Use **Up/Down** inside a card's detail to browse the available shop offers. Empty offers are skipped.
+- Use **Up/Down** inside a card's detail to navigate between the available shop offers.
 - **A/B** return to the native TRADE menu with the current offer selected.
 - White arrows matching the Album indicate available offers above and below. An arrow is hidden when no offer remains in that direction.
 - Cards not yet collected show a **NEW** badge on red below their ID panel.
-- *Back-up* markers: If you have a card you can use to *back-up* another card, it will be shown in the card details, both in the album and in the deck.
+- *Back-up* markers: Card details show when you have a card in your Album or Deck that can *back-up* the displayed card.
 
 ## What changes after winning a card?
 
