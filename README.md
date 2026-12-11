@@ -1,6 +1,12 @@
 # NEO-UX | SNK vs. Capcom - Card Fighters' Clash
 
 Improved user experience for the Capcom version of SNK vs. Capcom - Card Fighters' Clash for Neo Geo Pocket Color.
+- Navigate between cards in your hand to view their details
+- See *back-up* markers on cards in your hand
+- See a "NEW" badge on cards won in battle and in the shop
+- Navigate between cards details in shop
+- See *back-up* markers in the shop
+- See *back-up* markers in your Album
 
 <img src="assets/neo-interface.jpg" width="400px">
 
