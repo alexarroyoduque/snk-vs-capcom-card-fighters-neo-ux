@@ -1,9 +1,9 @@
 # Changelog
 
 ### 1.0.0 (11, December 2026)
-- Navigation through hand card details
-- Hand card details with *back-up* markers
-- “NEW” badge after winning a battle and in the shop
-- Navigation through shop item details
-- Shop: *back-up* markers
-- Album: *back-up* markers
+- Navigate between cards in your hand to view their details
+- See *back-up* markers on cards in your hand
+- See a "NEW" badge on cards won in battle and in the shop
+- Navigate between cards details in shop
+- See *back-up* markers in the shop
+- See *back-up* markers in your Album
