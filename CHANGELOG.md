@@ -1,6 +1,6 @@
 # Changelog
 
-### 1.0.0 (11, December 2026)
+### 1.0.0 (16, December 2026)
 - Navigate between cards in your hand to view their details
 - See *back-up* markers on cards in your hand
 - See a "NEW" badge on cards won in battle and in the shop
